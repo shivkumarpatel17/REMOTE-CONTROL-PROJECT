@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=GarageDoor
+comment0.text=From\ Head\ First\ Design\ Patterns,\ Freeman\ &\ Robson\ et\ al.
+comment1.params=location
+comment1.target=GarageDoor(java.lang.String)
+comment2.params=
+comment2.target=void\ up()
+comment3.params=
+comment3.target=void\ down()
+comment4.params=
+comment4.target=void\ stop()
+comment5.params=
+comment5.target=void\ lightOn()
+comment6.params=
+comment6.target=void\ lightOff()
+numComments=7

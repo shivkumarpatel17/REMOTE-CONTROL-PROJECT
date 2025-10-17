@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=LightOffCommand
+comment0.text=From\ Head\ First\ Design\ Patterns,\ Freeman\ &\ Robson\ et\ al.
+comment1.params=light
+comment1.target=LightOffCommand(Light)
+comment2.params=
+comment2.target=void\ execute()
+numComments=3

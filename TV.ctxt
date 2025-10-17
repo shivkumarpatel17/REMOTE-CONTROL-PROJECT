@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=TV
+comment0.text=From\ Head\ First\ Design\ Patterns,\ Freeman\ &\ Robson\ et\ al.
+comment1.params=location
+comment1.target=TV(java.lang.String)
+comment2.params=
+comment2.target=void\ on()
+comment3.params=
+comment3.target=void\ off()
+comment4.params=
+comment4.target=void\ setInputChannel()
+numComments=5
